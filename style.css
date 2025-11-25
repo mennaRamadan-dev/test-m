@@ -1,0 +1,40 @@
+h1{
+  font-size: 50px;
+  font-family: "Pacifico", cursive;
+  display: inline-block;
+  background: linear-gradient(#fec260, #fec260);
+  background-repeat: no-repeat;
+  background-size: 100% 30%;
+  background-position: 0 70%;
+ 
+  transition:background-size 0.2s ;
+  -webkit-transition:background-size 0.2s ;
+  -moz-transition:background-size 0.2s ;
+  -ms-transition:background-size 0.2s ;
+  -o-transition:background-size 0.2s ;
+}
+h1:hover{
+  background-size: 100% 50%;
+}
+
+
+.main{
+    background-color: #f7ecde;
+}
+
+label{
+    font-weight: 600 !important;
+}
+button{
+    background-color: #d1512d !important;
+    color: white !important;
+}
+
+h2 {
+  font-size: 24px;
+  font-weight: bold;
+  font-family: "Righteous", cursive;
+  background: linear-gradient(to right, #0f6629, #eef618);
+  -webkit-background-clip  : text;  
+  -webkit-text-fill-color: transparent;
+}
